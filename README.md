@@ -30,7 +30,7 @@ Identifying clinical, demographic, and operational drivers of 30-day hospital re
 | Project Lead | Omkar Shukla | `omkarshukla84` |
 | Data Lead | Omkar Shukla | `omkarshukla84` |
 | ETL Lead | Jatin Verma | `jatinverma2007` |
-| Analysis Lead | Rachit | `github-handle` |
+| Analysis Lead | Rachit Singh | [`rachiittt`](https://github.com/rachiittt) |
 | Visualization Lead | Shobhit | `github-handle` |
 | Report Lead | Rishav Dewan | `rishavdewan10` |
 | Strategy Lead | Aditya Yadav | `github-handle` |
